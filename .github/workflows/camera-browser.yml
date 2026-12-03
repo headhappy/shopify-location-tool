@@ -34,6 +34,8 @@ jobs:
         run: npm test
       - name: Real camera-library layout, capture and decoder tests
         run: node tests/camera-browser.mjs
+      - name: Label roll sizes and print-page regression
+        run: node tests/label-size-browser.mjs
       - uses: actions/upload-artifact@v5
         if: always()
         with:

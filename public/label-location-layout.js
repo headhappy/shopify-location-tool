@@ -50,9 +50,9 @@ export function locationTextLayout(value, widthMm=WIDTH_MM) {
   return {code, lines, sizes, small:sizes.some(size => size < 2.3)};
 }
 
-export function locationTextWarning(value) {
-  return locationTextLayout(value).small
-    ? 'Long location code: the full name is included, but text is small on 40 × 25 mm. Check the preview and print one test label.'
+export function locationTextWarning(value, widthMm=WIDTH_MM, paperName='40 × 25 mm') {
+  return locationTextLayout(value,widthMm).small
+    ? 'Long location code: the full name is included, but text is small on '+paperName+'. Check the preview and print one test label.'
     : '';
 }
 

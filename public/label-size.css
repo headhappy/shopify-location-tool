@@ -1,0 +1,21 @@
+/* Roll-width overrides: the existing 25mm vertical layouts are retained. */
+:root { --label-width: 40mm; }
+:root[data-label-width="50"] { --label-width: 50mm; }
+.label-page { width: var(--label-width); }
+.label-size-choice { margin-top: 15px; display: grid; gap: 5px; }
+.label-size-choice label { font-size: 13px; font-weight: 800; }
+.label-size-choice select { font-size: 14px; font-weight: 700; }
+.label-size-choice .helper { margin: 0; }
+.calibration-rule { width: calc(var(--label-width) - 5mm); justify-self: center; }
+:root[data-label-width="50"] .label-preview .label-page { transform: scale(1.7); }
+:root[data-label-width="50"] .template-location-qr { grid-template-columns: 18.8mm minmax(0,1fr); }
+:root[data-label-width="50"] .template-location-qr .location-qr-symbol { width: 18.8mm; padding: 1.8mm; }
+:root[data-label-width="50"] .product-footer .sku { max-width: 23mm; }
+@media (max-width:520px) {
+ :root[data-label-width="50"] .label-preview .label-page { transform: scale(1.3); }
+}
+@media print {
+ html,body { width: var(--label-width) !important; min-width: var(--label-width) !important; }
+ #printSheet { width: var(--label-width) !important; }
+ #printSheet .label-page { width: var(--label-width) !important; height:25mm !important; }
+}

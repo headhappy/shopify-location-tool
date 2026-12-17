@@ -1,0 +1,18 @@
+{
+  "name": "Scan Customer",
+  "tile_subheading": "Pilot pass · QR or barcode",
+  "ready": "Ready to scan",
+  "instructions": "Scan the Head Happy pilot pass with the till scanner or use the camera below. A match adds the customer to this basket.",
+  "camera": "Use camera",
+  "back": "Return to basket",
+  "camera_error": "Check camera access or try the till scanner.",
+  "unknown": "Pass not recognised. Try the Head Happy pilot pass.",
+  "unavailable": "Scanner unavailable. Use Add customer in the basket.",
+  "adding": "Adding customer. Keep this screen open.",
+  "added": "Customer added. Check the name in the basket.",
+  "already": "This customer is already on the basket.",
+  "occupied": "Another customer is on this basket. Check the name before continuing.",
+  "locked": "This basket cannot be edited. Start a new basket.",
+  "deal": "This basket has a Head Happy deal. Scan the customer before applying a deal.",
+  "unconfirmed": "Could not confirm the customer. Check the basket before trying again."
+}

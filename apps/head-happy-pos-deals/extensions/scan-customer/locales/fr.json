@@ -1,0 +1,18 @@
+{
+  "name": "Scan Customer",
+  "tile_subheading": "Carte pilote · QR ou code-barres",
+  "ready": "Prêt à scanner",
+  "instructions": "Scannez la carte pilote Head Happy avec le lecteur ou la caméra pour ajouter le client au panier.",
+  "camera": "Utiliser la caméra",
+  "back": "Retour au panier",
+  "camera_error": "Vérifiez l’accès à la caméra ou utilisez le lecteur.",
+  "unknown": "Carte inconnue. Essayez la carte pilote Head Happy.",
+  "unavailable": "Lecteur indisponible. Ajoutez le client depuis le panier.",
+  "adding": "Ajout en cours. Gardez cet écran ouvert.",
+  "added": "Client ajouté. Vérifiez le nom dans le panier.",
+  "already": "Ce client figure déjà dans le panier.",
+  "occupied": "Un autre client figure dans le panier. Vérifiez le nom.",
+  "locked": "Ce panier est verrouillé. Ouvrez un nouveau panier.",
+  "deal": "Ce panier contient une offre Head Happy. Scannez la carte client avant d’appliquer une offre.",
+  "unconfirmed": "Ajout non confirmé. Vérifiez le panier avant de réessayer."
+}

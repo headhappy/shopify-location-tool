@@ -1,0 +1,12 @@
+{
+  "name": "scan-customer",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@noble/hashes": "2.0.1",
+    "@preact/signals": "^2.3.x",
+    "@shopify/ui-extensions": "~2026.10.2",
+    "preact": "^10.10.x"
+  }
+}

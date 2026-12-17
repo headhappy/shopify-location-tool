@@ -1,5 +1,13 @@
 # Head Happy POS Deals
 
+## Scan Customer pilot
+
+On the POS home screen choose **Add tile → App → Head Happy POS Deals → Scan Customer** and save. Open the tile **before** scanning the pass and before applying a Head Happy deal. Use a paired scanner or tap **Use camera**. A successful scan returns to the basket. Check the customer name and any automatic pricing changes there. For the pilot, test on an empty basket and remove the customer afterwards without checking out.
+
+The tile accepts one pilot pass at Head Happy. Both symbols carry the same random code. The app checks it locally and calls Shopify POS to attach the existing customer. It cannot issue passes, look up email addresses, replace a customer or validate identity. A photo of the pass also works. Never rely on it for account access, age checks or redemptions. Revoke the pilot by releasing a version without this mapping. No Render change or new app scopes are needed.
+
+## Build a deal
+
 Tap **Build a deal** in Shopify POS, choose or scan the actual colours, check the complete set (including fixed components such as papers), and confirm to add it at the deal price. Return to the basket, check the total, then complete checkout normally.
 
 The app reads the existing Bundle Builder recipes and takes the deal price from their existing Shopify product. It does not add that parent SKU to the basket or create another product. Matching items already scanned are reused; only missing quantities are added. Shopify sells and deducts stock from the actual selected variants at checkout.

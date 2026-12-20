@@ -572,3 +572,21 @@ input:focus, select:focus, textarea:focus {
     page-break-after: auto;
   }
 }
+
+/* Customer shelf ticket. Leave white space around all four sides of the QR. */
+.template-customer-qr {
+  --symbol: 17mm;
+  grid-template-columns: var(--symbol) minmax(0,1fr);
+  gap: .6mm;
+  align-items: center;
+  text-align: center;
+}
+:root[data-label-width="50"] .template-customer-qr { --symbol: 19mm; }
+.shop-link { font-size: 1.95mm; font-weight: 700; }
+.shop-link .label-qr { width: var(--symbol); height: var(--symbol); padding: 1.65mm; }
+.shop-copy { display: flex; flex-direction: column; max-height: 22.8mm; min-width: 0; gap: .7mm; }
+.shop-copy strong { flex: none; font-weight: 900; white-space: nowrap; letter-spacing: -.03em; }
+.shop-name, .shop-variant { overflow: hidden; overflow-wrap: anywhere; font-weight: 700; }
+.shop-name { display: -webkit-box; -webkit-box-orient: vertical; font-size: 2.05mm; line-height: 1.06; }
+:root[data-label-width="50"] .shop-name { font-size: 2.35mm; }
+.shop-variant { flex: none; font-size: 1.95mm; white-space: nowrap; text-overflow: ellipsis; }

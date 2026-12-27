@@ -4,13 +4,23 @@
   const INTERVAL_MS = 10 * 60 * 1000;
   const RETRY_MS = 60 * 1000;
   const TIMEOUT_MS = 90 * 1000;
-  let nextPing = Date.now() + INTERVAL_MS;
+  // Fixed shop hours in UK time, including British Summer Time.
+  const shopHour = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', hour: '2-digit', hourCycle: 'h23'
+  });
+  function inKeepaliveHours(now) {
+    const hour = Number(shopHour.format(new Date(now)));
+    return hour >= 9 && hour < 21;
+  }
+  const loadedAt = Date.now();
+  let nextPing = loadedAt + (inKeepaliveHours(loadedAt) ? INTERVAL_MS : 0);
   let inFlight = false;
   let timer;
   let paused = false;
 
   async function check() {
-    if (paused || inFlight || Date.now() < nextPing || navigator.onLine === false) return;
+    const now = Date.now();
+    if (paused || inFlight || !inKeepaliveHours(now) || now < nextPing || navigator.onLine === false) return;
     inFlight = true;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), TIMEOUT_MS);
